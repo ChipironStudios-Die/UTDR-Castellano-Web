@@ -4,9 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>UTDR Castellano — Undertale y Deltarune en Español De ESPAÑA🇪🇸</title>
-<meta name="description" content="Traducciones al castellano de Undertale, Deltarune y otros fangames de Toby Fox, hechas por fans para la comunidad ESPAÑOLA🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸">
-<meta name="theme-color" content="#0b0b0f">
+<meta name="description" content="Traducciones al castellano de Undertale, Deltarune y otros fangames de Toby Fox, hechas por fans para la comunidad española.">
+<meta name="theme-color" content="#0b0b10">
+<meta property="og:title" content="UTDR Castellano — Undertale y Deltarune en Español">
+<meta property="og:description" content="Traducciones de fans al castellano de Undertale, Deltarune y otros fangames de Toby Fox.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://utdrcastellano.es/">
+<meta property="og:image" content="https://utdrcastellano.es/wallpaper.jpg">
 <link rel="icon" type="image/png" href="logo.png">
+<link rel="preload" as="image" href="wallpaper.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,27 +21,30 @@
 <body>
 
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-<header class="site-header">
+<header class="site-header" id="siteHeader">
   <div class="wrap header-row">
     <a class="brand" href="#inicio">
-      <img class="brand-logo" src="logo.png" alt="" aria-hidden="true">
+      <img class="brand-logo" src="logo.png" alt="" aria-hidden="true" width="28" height="28">
       <span class="brand-name">UTDR<span class="brand-name-accent">Castellano</span></span>
     </a>
 
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú">
       <span></span><span></span><span></span>
-      <span class="sr-only">Abrir menú</span>
     </button>
 
-    <nav class="primary-nav" id="primaryNav">
+    <nav class="primary-nav" id="primaryNav" aria-label="Navegación principal">
       <a href="#inicio">Inicio</a>
       <a href="#noticias">Noticias</a>
       <a href="#proyecto">El proyecto</a>
       <a href="#traducciones">Traducciones</a>
       <a href="#equipo">Equipo</a>
       <a href="#faq">Preguntas</a>
-      <a class="nav-cta" href="https://discord.gg/phRE95Wj89" target="_blank" rel="noopener">Discord</a>
+      <a class="nav-cta" href="https://discord.gg/phRE95Wj89" target="_blank" rel="noopener">
+        <svg class="discord-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.317 4.3698a19.7913 19.7913 0 0 0-4.8851-1.5152.0741.0741 0 0 0-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 0 0-.0785-.037 19.7363 19.7363 0 0 0-4.8852 1.515.0699.0699 0 0 0-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 0 0 .0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 0 0 .0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 0 0-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 0 1-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 0 1 .0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 0 1 .0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 0 1-.0066.1276 12.2986 12.2986 0 0 1-1.873.8914.0766.0766 0 0 0-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 0 0 .0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 0 0 .0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 0 0-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
+        Discord
+      </a>
     </nav>
   </div>
 </header>
@@ -45,31 +54,61 @@
   <!-- HERO -->
   <section class="hero" id="inicio">
     <div class="wrap hero-inner">
-      <p class="dialogue-line" id="heroEyebrow" aria-hidden="true"></p>
-      <h1 class="hero-title">
-        UTDR <span>Castellano</span>
-      </h1>
-      <p class="hero-subtitle">
-        Las Peores Traducciones del Universo UNDERTALE y DELTARUNE llaman a tu Puerta.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#traducciones">Ver traducciones</a>
-        <a class="btn btn-ghost" href="https://discord.gg/phRE95Wj89" target="_blank" rel="noopener">Únete al Discord</a>
+      <div class="hero-copy">
+        <p class="dialogue-line hero-eyebrow" id="heroEyebrow" aria-hidden="true"><span class="type-text"></span><span class="type-caret"></span></p>
+        <h1 class="hero-title">
+          <span class="hero-title-red">UTDR</span> <span class="hero-title-gold">Castellano</span>
+        </h1>
+        <p class="hero-subtitle">
+          Las Peores Traducciones del Universo UNDERTALE y DELTARUNE llaman a tu Puerta.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#traducciones">Ver traducciones</a>
+          <a class="btn btn-ghost" href="https://discord.gg/phRE95Wj89" target="_blank" rel="noopener">Únete al Discord</a>
+        </div>
       </div>
-      <iframe src="https://discord.com/widget?id=1570167073311555664&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+
+      <aside class="discord-card" aria-label="Comunidad en Discord">
+        <div class="discord-card-head">
+          <span class="discord-brand">
+            <svg class="discord-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.317 4.3698a19.7913 19.7913 0 0 0-4.8851-1.5152.0741.0741 0 0 0-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 0 0-.0785-.037 19.7363 19.7363 0 0 0-4.8852 1.515.0699.0699 0 0 0-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 0 0 .0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 0 0 .0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 0 0-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 0 1-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 0 1 .0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 0 1 .0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 0 1-.0066.1276 12.2986 12.2986 0 0 1-1.873.8914.0766.0766 0 0 0-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 0 0 .0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 0 0 .0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 0 0-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
+            <span>Comunidad Discord</span>
+          </span>
+          <span class="discord-status" id="discordStatus"><span class="status-dot" aria-hidden="true"></span><span class="discord-status-text">Activa</span></span>
+        </div>
+        <div class="discord-card-body">
+          <p class="discord-title">Únete al servidor</p>
+          <p class="discord-desc">
+            Descargas, soporte, avisos de nuevas versiones y un buen puñado de gente con mucha determinación.
+          </p>
+          <ul class="discord-perks">
+            <li>Descargas de parches y versiones</li>
+            <li>Ayuda con la instalación</li>
+            <li>Avisos y novedades del proyecto</li>
+          </ul>
+          <a class="btn btn-discord" href="https://discord.gg/phRE95Wj89" target="_blank" rel="noopener">
+            <svg class="discord-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.317 4.3698a19.7913 19.7913 0 0 0-4.8851-1.5152.0741.0741 0 0 0-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 0 0-.0785-.037 19.7363 19.7363 0 0 0-4.8852 1.515.0699.0699 0 0 0-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 0 0 .0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 0 0 .0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 0 0-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 0 1-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 0 1 .0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 0 1 .0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 0 1-.0066.1276 12.2986 12.2986 0 0 1-1.873.8914.0766.0766 0 0 0-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 0 0 .0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 0 0 .0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 0 0-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
+            Entrar al Discord
+          </a>
+          <p class="discord-note">O entra directamente con <span>discord.gg/phRE95Wj89</span></p>
+        </div>
+      </aside>
     </div>
   </section>
 
   <!-- NOTICIAS -->
-  <!-- Otra noticia: duplica un <article class="news-card"> entero, ponlo arriba y cambia fecha y textos. -->
+  <!-- Otra noticia: duplica un <article class="news-card"> entero, ponlo arriba,
+       muévele el <span class="news-latest">Nuevo</span> a la noticia más reciente
+       y cambia fecha y textos. -->
   <section class="section section-alt" id="noticias">
     <div class="wrap">
       <h2>Noticias</h2>
 
       <div class="news-list">
-        <article class="news-card">
+        <article class="news-card news-card--latest">
+          <span class="news-latest">Nuevo</span>
           <div class="news-date" aria-hidden="true">
-            <span class="news-date-label">Fecha:</span>
+            <span class="news-date-label">Fecha</span>
             <span class="news-date-day">24</span>
             <span class="news-date-month">septiembre 2026</span>
           </div>
@@ -89,7 +128,7 @@
         </article>
         <article class="news-card">
           <div class="news-date" aria-hidden="true">
-            <span class="news-date-label">Fecha:</span>
+            <span class="news-date-label">Fecha</span>
             <span class="news-date-day">22</span>
             <span class="news-date-month">septiembre 2026</span>
           </div>
@@ -111,7 +150,6 @@
       </div>
     </div>
   </section>
-
   <!-- SOBRE EL PROYECTO -->
   <section class="section" id="proyecto">
     <div class="wrap section-grid">
@@ -132,15 +170,15 @@
       <dl class="stat-box" aria-label="Datos del proyecto">
         <div class="stat">
           <dt>Proyectos activos</dt>
-          <dd>3</dd>
+          <dd><span data-count="3">3</span></dd>
         </div>
         <div class="stat">
           <dt>Personas en el equipo</dt>
-          <dd>10</dd>
+          <dd><span data-count="10">10</span></dd>
         </div>
         <div class="stat">
           <dt>Coste para ti</dt>
-          <dd>0 Pesetas</dd>
+          <dd><span data-count="0">0</span> Pesetas</dd>
         </div>
       </dl>
     </div>
@@ -151,8 +189,8 @@
     <div class="wrap">
       <h2>Traducciones</h2>
       <p class="section-intro">
-        Este es el estado de cada proyecto ahora mismo. Pulsa en un parche
-        para descargarlo.
+        Este es el estado de cada proyecto ahora mismo. Los parches disponibles
+        se descargan con un solo clic.
       </p>
 
       <div class="card-grid">
@@ -160,7 +198,7 @@
         <article class="game-card">
           <header class="game-card-head">
             <h3>Undertale (Subcuento)</h3>
-            <span class="badge badge-progress">En Pausa</span>
+            <span class="badge badge-progress">En pausa</span>
           </header>
           <p>Traducción íntegra del juego original: rutas pacifista, neutral y sin piedad, con todos los finales y secretos.</p>
           <div class="hp-bar-row">
@@ -169,7 +207,7 @@
             </div>
             <span class="hp-percent" aria-hidden="true">20%</span>
           </div>
-          <a class="btn btn-small" href="#">¿Y yo que pongo aquí?</a>
+          <span class="btn btn-small btn-soon" aria-disabled="true" title="Disponible próximamente">¿Y yo que pongo aquí?</span>
         </article>
 
         <article class="game-card">
@@ -177,14 +215,14 @@
             <h3>Undertale 10th anniversary (10º aniversario de Subcuento)</h3>
             <span class="badge badge-done">Completado</span>
           </header>
-          <p>Traducción íntegra del juego creado por su décimo aniversario</p>
+          <p>Traducción íntegra del juego creado por su décimo aniversario.</p>
           <div class="hp-bar-row">
             <div class="hp-bar" role="img" aria-label="Progreso: 100%">
               <div class="hp-fill" style="width:100%"></div>
             </div>
             <span class="hp-percent" aria-hidden="true">100%</span>
           </div>
-          <a class="btn btn-small" href="/descargas/UT10B.zip" download>Descargar</a>
+          <a class="btn btn-small" href="/descargas/UT10B.zip" download><span class="btn-icon" aria-hidden="true">↓</span>Descargar</a>
         </article>
 
         <article class="game-card">
@@ -199,13 +237,13 @@
             </div>
             <span class="hp-percent" aria-hidden="true">20%</span>
           </div>
-          <a class="btn btn-small" href="/descargas/DeltaCAS.zip" download>Descargar</a>
+          <a class="btn btn-small" href="/descargas/DeltaCAS.zip" download><span class="btn-icon" aria-hidden="true">↓</span>Descargar</a>
         </article>
 
         <article class="game-card">
           <header class="game-card-head">
             <h3>Undertale Yellow (Subcuento Amarillo)</h3>
-            <span class="badge badge-progress">En Curso</span>
+            <span class="badge badge-progress">En curso</span>
           </header>
           <p>El fangame no oficial favorito de la comunidad, ahora de camino al castellano.</p>
           <div class="hp-bar-row">
@@ -214,7 +252,7 @@
             </div>
             <span class="hp-percent" aria-hidden="true">1%</span>
           </div>
-          <a class="btn btn-small" href="#">Ten Paciencia</a>
+          <span class="btn btn-small btn-soon" aria-disabled="true" title="Disponible próximamente">Ten paciencia</span>
         </article>
 
         <article class="game-card">
@@ -237,20 +275,19 @@
             <h3>Sonic over Susie (El Prisas sobre Susana)</h3>
             <span class="badge badge-open">Planteado</span>
           </header>
-          <p>El fangame que reemplaza a Susana por El Prisas</p>
+          <p>El fangame que reemplaza a Susana por El Prisas.</p>
           <div class="hp-bar-row">
             <div class="hp-bar" role="img" aria-label="Progreso: 0%">
               <div class="hp-fill" style="width:0%"></div>
             </div>
             <span class="hp-percent" aria-hidden="true">0%</span>
           </div>
-          <a class="btn btn-small" href="#">¿Y yo que pongo aquí?</a>
+          <span class="btn btn-small btn-soon" aria-disabled="true" title="Disponible próximamente">¿Y yo que pongo aquí?</span>
         </article>
 
       </div>
     </div>
   </section>
-
   <!-- EQUIPO -->
   <section class="section" id="equipo">
     <div class="wrap">
@@ -260,33 +297,55 @@
       </p>
 
       <div class="role-grid">
-        <div class="role-card">
+        <div class="role-card role-card--members">
           <h3>Miembros</h3>
-          <p>
-            Kovers Round: Dueño del proyecto, dirección general y traductor principal de Runadelta.
-            <br>
-            ChipironStudios: Página web, administración, voz de Jevil en Runadelta, programador y traductor de Undertale Yellow.
-            <br>
-            El Duque De los Puzles: Varias voces y traductor de CaartiRexlas (Rouxls Kaard)
-            <br>
-            Montejo121: Voz de Jackenstein y gestor de redes sociales.
-            <br>
-            Marimentita: Voz de los covers de "No Olvides" y "Sea la Próxima Vez"
-            <br>
-            L: Voz de Florencio (Flowery)
-          </p>
+          <ul class="member-list">
+            <li>
+              <strong>Kovers Round</strong>
+              <span>Dueño del proyecto, dirección general y traductor principal de Runadelta.</span>
+            </li>
+            <li>
+              <strong>ChipironStudios</strong>
+              <span>Página web, administración, voz de Jevil en Runadelta, programador y traductor de Undertale Yellow.</span>
+            </li>
+            <li>
+              <strong>El Duque De los Puzles</strong>
+              <span>Varias voces y traductor de CaartiRexlas (Rouxls Kaard).</span>
+            </li>
+            <li>
+              <strong>Montejo121</strong>
+              <span>Voz de Jackenstein y gestor de redes sociales.</span>
+            </li>
+            <li>
+              <strong>Marimentita</strong>
+              <span>Voz de los covers de «No Olvides» y «Sea la Próxima Vez».</span>
+            </li>
+            <li>
+              <strong>L</strong>
+              <span>Voz de Florencio (Flowery).</span>
+            </li>
+          </ul>
         </div>
         <div class="role-card">
           <h3>Programación Base</h3>
-          <p><a href="https://deltaesp.site">DeltaESP</a> y <a href="https://undertale-spanish.com/">UTES</a></p>
+          <div class="link-grid">
+            <a class="link-pill" href="https://deltaesp.site" target="_blank" rel="noopener">DeltaESP <span aria-hidden="true">↗</span></a>
+            <a class="link-pill" href="https://undertale-spanish.com/" target="_blank" rel="noopener">UTES <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
         <div class="role-card">
           <h3>Testing</h3>
-          <p>ChipironStudios, Kovers Round, Montejo121, ladronzuelo, gl1tch3r_x, estedi y cocodios1</p>
+          <ul class="chip-list">
+            <li>ChipironStudios</li>
+            <li>Kovers Round</li>
+            <li>Montejo121</li>
+            <li>ladronzuelo</li>
+            <li>gl1tch3r_x</li>
+            <li>estedi</li>
+            <li>cocodios1</li>
+          </ul>
         </div>
       </div>
-
-      </p>
     </div>
   </section>
 
@@ -297,32 +356,44 @@
 
       <div class="accordion">
         <div class="accordion-item">
-          <button class="accordion-trigger" aria-expanded="false">
-            ¿Esto es un juego pirata?
+          <button class="accordion-trigger" id="faq-trigger-1" type="button" aria-expanded="false" aria-controls="faq-panel-1">
+            <span class="accordion-index" aria-hidden="true">01</span>
+            <span class="accordion-label">¿Esto es un juego pirata?</span>
+            <span class="accordion-icon" aria-hidden="true"></span>
           </button>
-          <div class="accordion-panel">
-            <p>No. Solo distribuimos parches de traducción de textos.
-              Necesitas tener el juego original para aplicarlos.</p>
+          <div class="accordion-panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
+            <div class="accordion-panel-inner">
+              <p>No. Solo distribuimos parches de traducción de textos.
+                Necesitas tener el juego original para aplicarlos.</p>
+            </div>
           </div>
         </div>
 
         <div class="accordion-item">
-          <button class="accordion-trigger" aria-expanded="false">
-            ¿Cómo instalo un parche?
+          <button class="accordion-trigger" id="faq-trigger-2" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+            <span class="accordion-index" aria-hidden="true">02</span>
+            <span class="accordion-label">¿Cómo instalo un parche?</span>
+            <span class="accordion-icon" aria-hidden="true"></span>
           </button>
-          <div class="accordion-panel">
-            <p>Cada descarga incluye un tutorial de texto paso a
-              paso. Si tienes dudas, pregunta en el Discord.</p>
+          <div class="accordion-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
+            <div class="accordion-panel-inner">
+              <p>Cada descarga incluye un tutorial de texto paso a
+                paso. Si tienes dudas, pregunta en el Discord.</p>
+            </div>
           </div>
         </div>
 
         <div class="accordion-item">
-          <button class="accordion-trigger" aria-expanded="false">
-            ¿Vais a traducir tal fangame?
+          <button class="accordion-trigger" id="faq-trigger-3" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+            <span class="accordion-index" aria-hidden="true">03</span>
+            <span class="accordion-label">¿Vais a traducir tal fangame?</span>
+            <span class="accordion-icon" aria-hidden="true"></span>
           </button>
-          <div class="accordion-panel">
-            <p>Depende de la demanda y de si contamos con permiso del
-              autor. Puedes proponerlo en el servidor de Discord.</p>
+          <div class="accordion-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3">
+            <div class="accordion-panel-inner">
+              <p>Depende de la demanda y de si contamos con permiso del
+                autor. Puedes proponerlo en el servidor de Discord.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -330,25 +401,29 @@
   </section>
 
 </main>
-
 <footer class="site-footer">
   <div class="wrap footer-row">
     <div class="footer-brand">
-      <img class="brand-logo" src="logo.png" alt="" aria-hidden="true">
-      <p>UTDR Castellano<br><span>Traducciones de fans, para fans.</span></p>
+      <img class="brand-logo" src="logo.png" alt="" aria-hidden="true" width="34" height="34">
+      <div>
+        <p class="footer-title">UTDR Castellano</p>
+        <p class="footer-tagline">Traducciones de fans, para fans.</p>
+        <p class="footer-made">Hecho con <span class="heart" aria-hidden="true">♥</span> y determinación</p>
+      </div>
     </div>
 
-    <div class="footer-links">
-      <a href="https://discord.gg/phRE95Wj89" target="_blank" rel="noopener">Discord</a>
-      <a href="https://www.youtube.com/@UtdrCas_tradus" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.instagram.com/utdr_cas/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.tiktok.com/@utdr_cas" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://x.com/utdr_cas" target="_blank" rel="noopener">X (Twitter)</a>
-      <br>
-      <a href="mailto:contacto@utdrcastellano.es" target="_blank" rel="noopener">contacto@utdrcastellano.es</a>
+    <div class="footer-contact">
+      <nav class="footer-links" aria-label="Redes sociales">
+        <a href="https://discord.gg/phRE95Wj89" target="_blank" rel="noopener">Discord</a>
+        <a href="https://www.youtube.com/@UtdrCas_tradus" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/utdr_cas/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@utdr_cas" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://x.com/utdr_cas" target="_blank" rel="noopener">X (Twitter)</a>
+      </nav>
+      <a class="footer-mail" href="mailto:contacto@utdrcastellano.es">contacto@utdrcastellano.es</a>
     </div>
   </div>
-  <div class="wrap">
+  <div class="wrap footer-bottom">
     <p class="footer-disclaimer">
       UTDR Castellano es un proyecto de fans sin ánimo de lucro. Undertale y
       Deltarune son propiedad de Toby Fox; no estamos afiliados oficialmente
@@ -357,6 +432,12 @@
   </div>
 </footer>
 
+<button class="to-top" id="toTop" type="button" aria-label="Volver arriba" title="Volver arriba">
+  <span aria-hidden="true">↑</span>
+</button>
+
 <script src="script.js"></script>
+</body>
+</html>
 </body>
 </html>
